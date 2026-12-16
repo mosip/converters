@@ -49,10 +49,10 @@ Pinned platform (stable; not latest milestone):
 MPL-2.0 (LICENSE / licenses/MPL-2.0.txt)
 ===========================
 
-- This repository (io.mosip.kernel:kernel-bio-converter 1.4.1-SNAPSHOT)
-- io.mosip.kernel:kernel-core 1.4.1-SNAPSHOT
-- io.mosip.kernel:kernel-auth-adapter 1.4.1-SNAPSHOT
-- io.mosip.biometric.util:biometrics-util 1.4.1-SNAPSHOT
+- This repository (io.mosip.kernel:kernel-bio-converter 1.4.0-SNAPSHOT)
+- io.mosip.kernel:kernel-core 1.4.0-SNAPSHOT
+- io.mosip.kernel:kernel-auth-adapter 1.4.0-SNAPSHOT
+- io.mosip.biometric.util:biometrics-util 1.4.0-SNAPSHOT
 
 ===========================
 MIT License (licenses/MIT.txt)

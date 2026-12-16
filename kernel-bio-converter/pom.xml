@@ -13,14 +13,14 @@
 
 	<groupId>io.mosip.kernel</groupId>
 	<artifactId>kernel-bio-converter</artifactId>
-	<version>1.4.1-SNAPSHOT</version>
+	<version>1.4.0-SNAPSHOT</version>
 	<name>kernel-bio-converter</name>
 	<description>
 		MOSIP biometric ISO↔image converter service and embeddable library.
 		Fat JAR: runnable Spring Boot service (POST /v1/converter-service/convert).
 		Classifier lib: constant/, dto/, exception/, service/** for embedding in other MOSIP modules.
 		JDK 21, Spring Boot 4.1.1, no kernel-bom. Depends on kernel-core / kernel-auth-adapter /
-		biometrics-util 1.4.1-SNAPSHOT.
+		biometrics-util 1.4.0-SNAPSHOT.
 	</description>
 	<url>https://github.com/mosip/converters</url>
 
@@ -94,9 +94,9 @@
 
 		<!-- ── MOSIP (external — no kernel-bom) ─────────────────────────────── -->
 		<!-- commons/kernel + bio-utils must be installed locally for these SNAPSHOTs. -->
-		<kernel.core.version>1.4.1-SNAPSHOT</kernel.core.version>
-		<kernel.auth.adapter.version>1.4.1-SNAPSHOT</kernel.auth.adapter.version>
-		<mosip.biometrics.util.version>1.4.1-SNAPSHOT</mosip.biometrics.util.version>
+		<kernel.core.version>1.4.0-SNAPSHOT</kernel.core.version>
+		<kernel.auth.adapter.version>1.4.0-SNAPSHOT</kernel.auth.adapter.version>
+		<mosip.biometrics.util.version>1.4.0-SNAPSHOT</mosip.biometrics.util.version>
 	</properties>
 
 	<dependencyManagement>

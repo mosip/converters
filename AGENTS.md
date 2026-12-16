@@ -13,4 +13,4 @@ converters/
 
 **Build/run:** `cd kernel-bio-converter && mvn clean install "-Dgpg.skip=true"` · `run-local.bat|sh` `init|start|smoke|stop|test|all|docker`
 
-**Rules:** one folder · Grep/Glob · skip `target/` · pins `1.4.1-SNAPSHOT` · no `kernel-bom`/`kernel-logger-logback` · Jackson2 via `jackson2.bom.version`(**2.22.3**) never Boot `jackson-bom.version` · freeze `POST /v1/converter-service/convert` + `-lib` · JaCoCo≥95% · GC flags only in `run-local.*` not Dockerfile
+**Rules:** one folder · Grep/Glob · skip `target/` · pins `1.4.0-SNAPSHOT` · no `kernel-bom`/`kernel-logger-logback` · Jackson2 via `jackson2.bom.version`(**2.22.3**) never Boot `jackson-bom.version` · freeze `POST /v1/converter-service/convert` + `-lib` · JaCoCo≥95% · GC flags only in `run-local.*` not Dockerfile

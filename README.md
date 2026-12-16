@@ -10,7 +10,7 @@ Ships as a **runnable service** and an embeddable **`-lib`** JAR.
 |---|---|
 | **JDK** | 21 |
 | **Spring Boot** | 4.1.1 (no `kernel-bom`) |
-| **Module version** | `1.4.1-SNAPSHOT` |
+| **Module version** | `1.4.0-SNAPSHOT` |
 | **Main class** | `io.mosip.kernel.bio.converter.KernelBioConverterApplication` |
 | **HTTP port / context** | `8079` / `/v1/converter-service` |
 | **License** | [MPL 2.0](LICENSE) — see [NOTICE](NOTICE) |
@@ -41,8 +41,8 @@ Ships as a **runnable service** and an embeddable **`-lib`** JAR.
 - **JDK 21**, **Maven 3.9+**
 - **Docker** (optional — for `run-local … docker`)
 - Local SNAPSHOTs (or your snapshot repo):
-  - `commons/kernel` → `kernel-core`, `kernel-auth-adapter` **1.4.1-SNAPSHOT**
-  - `bio-utils` → `biometrics-util` **1.4.1-SNAPSHOT**
+  - `commons/kernel` → `kernel-core`, `kernel-auth-adapter` **1.4.0-SNAPSHOT**
+  - `bio-utils` → `biometrics-util` **1.4.0-SNAPSHOT**
 - Config: [mosip-config](https://github.com/mosip/mosip-config) (optional for local demos)
 
 ---
@@ -200,7 +200,8 @@ chmod +x run-local.sh
 
 ## Manual `java -jar` (any OS)
 
-Package first (`run-local … init` or `mvn package "-Dgpg.skip=true"`), then:
+Package first (`run-local … init` or `mvn clean package "-Dgpg.skip=true"`).
+In the commands below, replace `<version>` with the version in the runnable JAR filename under `target/`.
 
 **Linux / macOS / WSL / Git Bash:**
 
@@ -227,7 +228,7 @@ java \
   --add-opens java.base/java.time.LocalDateTime.date=ALL-UNNAMED \
   --add-opens java.base/jdk.internal.reflect.DirectMethodHandleAccessor=ALL-UNNAMED \
   --enable-preview \
-  -jar target/kernel-bio-converter-1.4.1-SNAPSHOT.jar
+  -jar "target/kernel-bio-converter-<version>.jar"
 ```
 
 **Windows cmd:**
@@ -255,7 +256,7 @@ java ^
   --add-opens java.base/java.time.LocalDateTime.date=ALL-UNNAMED ^
   --add-opens java.base/jdk.internal.reflect.DirectMethodHandleAccessor=ALL-UNNAMED ^
   --enable-preview ^
-  -jar target\kernel-bio-converter-1.4.1-SNAPSHOT.jar
+  -jar "target\kernel-bio-converter-<version>.jar"
 ```
 
 Prefer `run-local` — it picks the fat JAR (skips `-lib` / sources / javadoc) and waits for readiness.

@@ -15,7 +15,7 @@ artifacts/
 run-local.bat|sh → init|start|smoke|stop|test|all|docker   # :8079 /v1/converter-service
 ```
 
-**Pins:** Boot**4.1.1** · Cloud**2025.1.3** · springdoc**3.1.1** · `jackson2.bom`**2.22.3** · MOSIP**1.4.1-SNAPSHOT** (`kernel-core`·`auth-adapter`·`biometrics-util`)
+**Pins:** Boot**4.1.1** · Cloud**2025.1.3** · springdoc**3.1.1** · `jackson2.bom`**2.22.3** · MOSIP**1.4.0-SNAPSHOT** (`kernel-core`·`auth-adapter`·`biometrics-util`)
 
 **Flow:** Controller → ServiceImpl → Finger/Face/IrisDecoder (`biometrics-util`) · errors `MOS-CNV-001…012|500`
 
